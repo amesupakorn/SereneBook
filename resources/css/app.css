@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+    .glassmorphism {
+        @apply bg-serene-surface-lowest/80 backdrop-blur-[24px];
+    }
+    
+    .ambient-shadow {
+        box-shadow: 0 12px 32px rgba(45, 51, 53, 0.08);
+    }
+    
+    .no-line-card {
+        @apply ambient-shadow bg-serene-surface-lowest rounded-[24px];
+    }
+}
